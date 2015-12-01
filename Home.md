@@ -10,8 +10,13 @@
 
 1）顶点着色器如下
 `var VSHADER_TEXT = ''`
+
 `+   'attribute vec3 aVertexPosition;\n'`
+
 `+   'void main() {\n'`
+
 `+   'gl_Position = vec4(aVertexPosition, 1.0);\n'`
+
 `+   'gl_PointSize = 100.0;\n'`
+
 `+   '}';`
